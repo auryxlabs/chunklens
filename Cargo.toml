@@ -24,9 +24,9 @@ walkdir = "3.0"
 ratatui = "0.30"
 crossterm = "0.29"
 base64 = "0.23"
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7", default-features = false }
 tempfile = "3.15"
-rpassword = "7"
+rpassword = "8"
 xxhash-rust = { version = "0.8", features = ["xxh32"] }
 prost = "0.14"
 libdeflater = "1.26.1"
